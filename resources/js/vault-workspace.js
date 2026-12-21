@@ -1,5 +1,5 @@
-import { decryptData, encryptData } from './vault-crypto';
-import { calculateEntropy, generatePassword, generatePassphrase } from './vault-generator';
+import { decryptData, encryptData } from './vault-crypto.js';
+import { calculateEntropy, generatePassword, generatePassphrase } from './vault-generator.js';
 
 const clipboardTextEncoder = new TextEncoder();
 let clipboardWriteQueue = Promise.resolve();

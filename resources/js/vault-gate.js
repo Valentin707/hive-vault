@@ -8,7 +8,7 @@ import {
     importSessionKey,
     persistSessionKey,
     startAutoLock,
-} from './vault-crypto';
+} from './vault-crypto.js';
 
 const VERIFICATION_PAYLOAD = JSON.stringify({ status: 'HIVE_VAULT_VERIFIED' });
 
