@@ -8,6 +8,8 @@
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
 
+/* Keep interface text between 12px and 38px while enlarging the original type scale. */
+
 html[data-theme="hive"] {
     color-scheme: dark;
     min-height: 100%;
@@ -116,7 +118,7 @@ html[data-theme="hive"] .hive-brand__mark {
     border: 1px solid rgba(255, 83, 97, 0.55);
     background: rgba(255, 83, 97, 0.08);
     color: var(--hive-red);
-    font-size: 16px;
+    font-size: 19px;
     font-weight: 700;
 }
 
@@ -126,14 +128,14 @@ html[data-theme="hive"] .hive-brand__copy {
 }
 
 html[data-theme="hive"] .hive-brand__name {
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 600;
 }
 
 html[data-theme="hive"] .hive-eyebrow {
     margin: 0;
     color: var(--hive-muted);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.16em;
     line-height: 1.5;
@@ -156,7 +158,7 @@ html[data-theme="hive"] .hive-nav form {
 html[data-theme="hive"] .hive-core-link {
     gap: 7px;
     color: var(--hive-rose-light);
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.09em;
     text-decoration: none;
 }
@@ -183,7 +185,7 @@ html[data-theme="hive"] .hive-operator {
 
 html[data-theme="hive"] .hive-operator__name {
     color: var(--hive-text-secondary);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 html[data-theme="hive"] .hive-role-badge {
@@ -191,7 +193,7 @@ html[data-theme="hive"] .hive-role-badge {
     border: 1px solid var(--hive-border);
     background: rgba(173, 193, 207, 0.06);
     color: var(--hive-metal);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     line-height: 1.2;
     text-transform: uppercase;
@@ -212,7 +214,7 @@ html[data-theme="hive"] .hive-disconnect {
     color: var(--hive-red);
     cursor: pointer;
     font: inherit;
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
@@ -246,7 +248,7 @@ html[data-theme="hive"] .hive-page-heading {
 html[data-theme="hive"] .hive-page-heading h1 {
     margin: 9px 0 7px;
     color: var(--hive-text-bright);
-    font-size: clamp(25px, 4vw, 36px);
+    font-size: clamp(30px, 4.8vw, 38px);
     font-weight: 500;
     letter-spacing: -0.04em;
     line-height: 1.2;
@@ -255,7 +257,7 @@ html[data-theme="hive"] .hive-page-heading h1 {
 html[data-theme="hive"] .hive-page-heading__summary {
     margin: 0;
     color: var(--hive-muted);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.6;
 }
 
@@ -265,7 +267,7 @@ html[data-theme="hive"] .hive-link-status {
     gap: 9px;
     margin: 0 0 3px;
     color: var(--hive-text-secondary);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -304,7 +306,7 @@ html[data-theme="hive"] .hive-panel__meta {
 html[data-theme="hive"] .hive-panel h2 {
     margin: 24px 0 10px;
     color: var(--hive-text-bright);
-    font-size: 16px;
+    font-size: 19px;
     font-weight: 500;
     line-height: 1.35;
 }
@@ -317,7 +319,7 @@ html[data-theme="hive"] .hive-panel__description {
     max-width: 58ch;
     margin: 0;
     color: var(--hive-muted);
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.7;
 }
 
@@ -325,7 +327,7 @@ html[data-theme="hive"] .hive-state {
     padding: 4px 7px;
     border: 1px solid var(--hive-border-soft);
     color: var(--hive-metal);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
@@ -345,12 +347,12 @@ html[data-theme="hive"] .hive-panel__readout {
     padding-top: 24px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-panel__readout strong {
     color: var(--hive-rose-light);
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.08em;
 }
@@ -360,7 +362,7 @@ html[data-theme="hive"] .hive-panel__link {
     gap: 8px;
     margin-top: 18px;
     color: var(--hive-rose-light);
-    font-size: 10px;
+    font-size: 12px;
     text-decoration: none;
     transition: color 150ms ease;
 }
@@ -383,7 +385,7 @@ html[data-theme="hive"] .hive-footer {
     padding-top: 16px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -403,7 +405,7 @@ html[data-theme="hive"] .hive-vault-panel {
 
 html[data-theme="hive"] .hive-vault-panel h2 {
     margin-top: 23px;
-    font-size: clamp(18px, 3vw, 22px);
+    font-size: clamp(21.6px, 3.6vw, 26.4px);
 }
 
 html[data-theme="hive"] .hive-vault-notice {
@@ -425,12 +427,12 @@ html[data-theme="hive"] .hive-vault-notice__marker {
     place-items: center;
     border: 1px solid rgba(216, 183, 118, 0.55);
     color: #d8b776;
-    font-size: 11px;
+    font-size: 13px;
 }
 
 html[data-theme="hive"] .hive-vault-notice p {
     margin: 0;
-    font-size: 10px;
+    font-size: 12px;
     line-height: 1.7;
 }
 
@@ -447,7 +449,7 @@ html[data-theme="hive"] .hive-vault-field {
 
 html[data-theme="hive"] .hive-vault-field label {
     color: var(--hive-text-secondary);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.13em;
     text-transform: uppercase;
 }
@@ -461,7 +463,7 @@ html[data-theme="hive"] .hive-vault-field input {
     background: #07090b;
     color: var(--hive-text-bright);
     font: inherit;
-    font-size: 13px;
+    font-size: 16px;
     letter-spacing: 0.04em;
 }
 
@@ -477,7 +479,7 @@ html[data-theme="hive"] .hive-password-strength {
     align-items: center;
     gap: 10px;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -510,7 +512,7 @@ html[data-theme="hive"] .hive-vault-button {
     color: var(--hive-text-bright);
     cursor: pointer;
     font: inherit;
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
@@ -541,7 +543,7 @@ html[data-theme="hive"] .hive-vault-error {
     border: 1px solid rgba(193, 111, 125, 0.45);
     background: rgba(119, 50, 63, 0.16);
     color: #d9929d;
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.06em;
     line-height: 1.6;
 }
@@ -549,7 +551,7 @@ html[data-theme="hive"] .hive-vault-error {
 html[data-theme="hive"] .hive-vault-footnote {
     margin: 18px 0 0;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -576,7 +578,7 @@ html[data-theme="hive"] .hive-vault-statusbar__lock {
 html[data-theme="hive"] .hive-vault-statusbar__encryption strong,
 html[data-theme="hive"] .hive-vault-countdown {
     color: #b8dec9;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -613,12 +615,12 @@ html[data-theme="hive"] .hive-vault-workspace__empty {
 
 html[data-theme="hive"] .hive-vault-workspace__empty p {
     margin: 0;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-workspace__glyph {
     color: var(--hive-rose);
-    font-size: 25px;
+    font-size: 30px;
 }
 
 html[data-theme="hive"] [x-cloak] {
@@ -750,7 +752,7 @@ html[data-theme="hive"] .hive-vault-pane-heading {
 
 html[data-theme="hive"] .hive-vault-pane-mark {
     color: rgba(173, 193, 207, 0.42);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.12em;
 }
 
@@ -778,7 +780,7 @@ html[data-theme="hive"] .hive-vault-folder-select {
     color: var(--hive-text-secondary);
     cursor: pointer;
     font: inherit;
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.06em;
     text-align: left;
     text-transform: uppercase;
@@ -810,13 +812,13 @@ html[data-theme="hive"] .hive-vault-filter__icon {
     width: 15px;
     place-items: center;
     color: var(--hive-metal);
-    font-size: 12px;
+    font-size: 14px;
 }
 
 html[data-theme="hive"] .hive-vault-count {
     min-width: 19px;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     text-align: right;
 }
 
@@ -851,7 +853,7 @@ html[data-theme="hive"] .hive-vault-icon-button {
     color: var(--hive-muted);
     cursor: pointer;
     font: inherit;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1;
 }
 
@@ -869,7 +871,7 @@ html[data-theme="hive"] .hive-vault-icon-button.is-danger:hover {
 html[data-theme="hive"] .hive-vault-add-folder {
     border-color: rgba(188, 119, 131, 0.35);
     color: var(--hive-rose-light);
-    font-size: 16px;
+    font-size: 19px;
 }
 
 html[data-theme="hive"] .hive-vault-folder-editor {
@@ -894,13 +896,13 @@ html[data-theme="hive"] .hive-vault-field textarea {
     background: #07090b;
     color: var(--hive-text-bright);
     font: inherit;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-folder-editor input {
     min-height: 32px;
     padding: 7px 8px;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-field textarea {
@@ -953,7 +955,7 @@ html[data-theme="hive"] .hive-vault-mini-button {
     color: var(--hive-text-secondary);
     cursor: pointer;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-decoration: none;
     text-transform: uppercase;
@@ -993,7 +995,7 @@ html[data-theme="hive"] .hive-vault-folder-row > .hive-vault-folder-select {
     flex: 1 1 auto;
     justify-content: flex-start;
     padding-right: 2px;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.03em;
     text-transform: none;
 }
@@ -1001,7 +1003,7 @@ html[data-theme="hive"] .hive-vault-folder-row > .hive-vault-folder-select {
 html[data-theme="hive"] .hive-vault-folder-glyph {
     flex: 0 0 auto;
     color: var(--hive-metal);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-folder-name {
@@ -1026,13 +1028,13 @@ html[data-theme="hive"] .hive-vault-folder-row:focus-within .hive-vault-folder-a
 html[data-theme="hive"] .hive-vault-folder-actions .hive-vault-icon-button {
     width: 22px;
     height: 25px;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-folder-empty {
     margin: 7px 8px;
     color: var(--hive-muted);
-    font-size: 9px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-rail-footer {
@@ -1043,7 +1045,7 @@ html[data-theme="hive"] .hive-vault-rail-footer {
     padding: 13px 8px 2px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -1055,7 +1057,7 @@ html[data-theme="hive"] .hive-vault-stream {
 html[data-theme="hive"] .hive-vault-stream-title {
     margin: 5px 0 0;
     color: var(--hive-text-bright);
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 500;
 }
 
@@ -1082,7 +1084,7 @@ html[data-theme="hive"] .hive-vault-search-wrap input {
     padding: 0;
     border: 0;
     background: transparent;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-search-wrap input:focus-visible {
@@ -1099,7 +1101,7 @@ html[data-theme="hive"] .hive-vault-new-entry {
     min-height: 36px;
     gap: 6px;
     padding: 0 10px;
-    font-size: 8px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-stream-status,
@@ -1108,7 +1110,7 @@ html[data-theme="hive"] .hive-vault-fields-loading {
     align-items: center;
     gap: 9px;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
@@ -1119,7 +1121,7 @@ html[data-theme="hive"] .hive-vault-inline-error {
     border: 1px solid rgba(193, 111, 125, 0.4);
     background: rgba(119, 50, 63, 0.14);
     color: var(--hive-danger-text);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1.55;
 }
 
@@ -1179,7 +1181,7 @@ html[data-theme="hive"] .hive-vault-item-icon {
     place-items: center;
     border: 1px solid var(--hive-border);
     color: var(--hive-metal);
-    font-size: 11px;
+    font-size: 13px;
 }
 
 html[data-theme="hive"] .hive-vault-item-copy {
@@ -1190,14 +1192,14 @@ html[data-theme="hive"] .hive-vault-item-copy {
 
 html[data-theme="hive"] .hive-vault-type-badge {
     color: var(--hive-rose-light);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.15em;
 }
 
 html[data-theme="hive"] .hive-vault-item-title {
     overflow: hidden;
     color: var(--hive-text-bright);
-    font-size: 10px;
+    font-size: 12px;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
@@ -1205,7 +1207,7 @@ html[data-theme="hive"] .hive-vault-item-title {
 html[data-theme="hive"] .hive-vault-item-folder {
     overflow: hidden;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
@@ -1214,7 +1216,7 @@ html[data-theme="hive"] .hive-vault-star {
     width: 29px;
     height: 32px;
     margin-right: 5px;
-    font-size: 14px;
+    font-size: 17px;
 }
 
 html[data-theme="hive"] .hive-vault-star.is-favorite {
@@ -1235,13 +1237,13 @@ html[data-theme="hive"] .hive-vault-stream-empty {
 html[data-theme="hive"] .hive-vault-stream-empty p {
     max-width: 25ch;
     margin: 0;
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.6;
 }
 
 html[data-theme="hive"] .hive-vault-empty-glyph {
     color: var(--hive-rose);
-    font-size: 25px;
+    font-size: 30px;
 }
 
 html[data-theme="hive"] .hive-vault-stream-footer {
@@ -1251,7 +1253,7 @@ html[data-theme="hive"] .hive-vault-stream-footer {
     padding-top: 9px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -1278,14 +1280,14 @@ html[data-theme="hive"] .hive-vault-inspector-empty .hive-vault-empty-glyph {
     place-items: center;
     margin-bottom: 17px;
     border: 1px solid var(--hive-border);
-    font-size: 20px;
+    font-size: 24px;
 }
 
 html[data-theme="hive"] .hive-vault-inspector-empty h2 {
     max-width: 23ch;
     margin: 10px 0;
     color: var(--hive-text-bright);
-    font-size: clamp(16px, 2vw, 21px);
+    font-size: clamp(19.2px, 2.4vw, 25.2px);
     font-weight: 500;
     line-height: 1.4;
 }
@@ -1293,14 +1295,14 @@ html[data-theme="hive"] .hive-vault-inspector-empty h2 {
 html[data-theme="hive"] .hive-vault-inspector-empty > p:not(.hive-eyebrow) {
     max-width: 35ch;
     margin: 0;
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.7;
 }
 
 html[data-theme="hive"] .hive-vault-inspector-coordinate {
     margin-top: 36px;
     color: rgba(173, 193, 207, 0.35);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.17em;
 }
 
@@ -1324,7 +1326,7 @@ html[data-theme="hive"] .hive-vault-inspector-heading h2 {
     overflow-wrap: anywhere;
     margin: 7px 0;
     color: var(--hive-text-bright);
-    font-size: clamp(16px, 2vw, 22px);
+    font-size: clamp(19.2px, 2.4vw, 26.4px);
     font-weight: 500;
     line-height: 1.35;
 }
@@ -1335,7 +1337,7 @@ html[data-theme="hive"] .hive-vault-inspector-subline {
     gap: 7px;
     margin: 0;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.04em;
 }
 
@@ -1377,7 +1379,7 @@ html[data-theme="hive"] .hive-vault-read-field pre {
     margin: 0;
     color: var(--hive-text-secondary);
     font: inherit;
-    font-size: 10px;
+    font-size: 12px;
     line-height: 1.65;
     overflow-wrap: anywhere;
     white-space: pre-wrap;
@@ -1398,12 +1400,12 @@ html[data-theme="hive"] .hive-vault-read-field-actions {
 html[data-theme="hive"] .hive-vault-read-field-actions .hive-vault-mini-button {
     min-height: 25px;
     padding: 0 6px;
-    font-size: 7px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-copied {
     color: var(--hive-success);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -1415,7 +1417,7 @@ html[data-theme="hive"] .hive-vault-inspector-meta {
     padding-top: 10px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-editor-fields {
@@ -1430,7 +1432,7 @@ html[data-theme="hive"] .hive-vault-field {
     gap: 6px;
     min-width: 0;
     color: var(--hive-text-secondary);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
@@ -1471,7 +1473,7 @@ html[data-theme="hive"] .hive-vault-choice {
     color: var(--hive-muted);
     cursor: pointer;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -1506,7 +1508,7 @@ html[data-theme="hive"] .hive-vault-auth-field {
 html[data-theme="hive"] .hive-vault-auth-field legend {
     margin-bottom: 6px;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
@@ -1541,7 +1543,7 @@ html[data-theme="hive"] .hive-vault-input-toggle {
     color: var(--hive-metal);
     cursor: pointer;
     font: inherit;
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.07em;
     text-transform: uppercase;
 }
@@ -1554,7 +1556,7 @@ html[data-theme="hive"] .hive-vault-validation-errors {
     border: 1px solid rgba(193, 111, 125, 0.4);
     background: rgba(119, 50, 63, 0.12);
     color: var(--hive-danger-text);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
@@ -1701,7 +1703,7 @@ html[data-theme="hive"] .hive-vault-terminal-heading .hive-eyebrow {
 html[data-theme="hive"] .hive-vault-terminal-state {
     flex: 0 0 auto;
     color: var(--hive-muted);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-align: right;
     text-transform: uppercase;
@@ -1728,7 +1730,7 @@ html[data-theme="hive"] .hive-vault-terminal-code {
     overflow-wrap: anywhere;
     color: var(--hive-text-secondary);
     font-family: var(--hive-font, "SFMono-Regular", Consolas, "Liberation Mono", monospace);
-    font-size: 9px;
+    font-size: 12px;
     line-height: 1.6;
     white-space: pre-wrap;
     word-break: break-word;
@@ -1747,7 +1749,7 @@ html[data-theme="hive"] .hive-vault-terminal-actions {
 html[data-theme="hive"] .hive-vault-terminal-actions .hive-vault-mini-button {
     min-height: 27px;
     padding: 0 7px;
-    font-size: 7px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-terminal-actions .hive-vault-copied {
@@ -1789,7 +1791,7 @@ html[data-theme="hive"] .hive-vault-clipboard-status {
     border: 1px solid rgba(255, 83, 97, 0.5);
     background: rgba(70, 15, 23, 0.72);
     color: #ff8791;
-    font-size: 8px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -1800,7 +1802,7 @@ html[data-theme="hive"] .hive-vault-button--wipe {
     padding: 0 7px;
     border-color: rgba(255, 83, 97, 0.44);
     color: #ff9ca4;
-    font-size: 7px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-button--wipe:hover:not(:disabled) {
@@ -1861,7 +1863,7 @@ html[data-theme="hive"] .hive-vault-audit-heading {
 html[data-theme="hive"] .hive-vault-security-heading h2 {
     margin: 6px 0 0;
     color: var(--hive-text-bright);
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 500;
 }
 
@@ -1880,7 +1882,7 @@ html[data-theme="hive"] .hive-vault-security-tab {
     color: var(--hive-muted);
     cursor: pointer;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -1910,7 +1912,7 @@ html[data-theme="hive"] .hive-vault-security-section-heading h3,
 html[data-theme="hive"] .hive-vault-audit-heading h3 {
     margin: 5px 0 0;
     color: var(--hive-text-bright);
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 500;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -1920,7 +1922,7 @@ html[data-theme="hive"] .hive-vault-security-current {
     padding: 5px 7px;
     border: 1px solid rgba(188, 119, 131, 0.38);
     color: var(--hive-rose-light);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.09em;
     white-space: nowrap;
 }
@@ -1939,7 +1941,7 @@ html[data-theme="hive"] .hive-vault-security-option {
     color: var(--hive-text-secondary);
     cursor: pointer;
     font: inherit;
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -1975,7 +1977,7 @@ html[data-theme="hive"] .hive-vault-crypto-readout > div {
 html[data-theme="hive"] .hive-vault-crypto-readout dt,
 html[data-theme="hive"] .hive-vault-crypto-readout dd {
     margin: 0;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -2005,7 +2007,7 @@ html[data-theme="hive"] .hive-vault-audit-table {
     min-width: 670px;
     border-collapse: collapse;
     color: var(--hive-text-secondary);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.04em;
     text-align: left;
 }
@@ -2022,7 +2024,7 @@ html[data-theme="hive"] .hive-vault-audit-table th {
     top: 0;
     background: #0a0a0c;
     color: var(--hive-muted);
-    font-size: 7px;
+    font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -2044,7 +2046,7 @@ html[data-theme="hive"] .hive-vault-audit-event {
     padding: 4px 5px;
     border: 1px solid rgba(173, 193, 207, 0.2);
     color: var(--hive-text-secondary);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.06em;
     white-space: nowrap;
 }
@@ -2074,7 +2076,7 @@ html[data-theme="hive"] .hive-vault-security-message {
     padding: 14px;
     border: 1px dashed var(--hive-border);
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-align: center;
     text-transform: uppercase;
@@ -2116,7 +2118,7 @@ html[data-theme="hive"] .hive-vault-generator-trigger {
     color: var(--hive-rose-light);
     cursor: pointer;
     font: inherit;
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.07em;
     text-transform: uppercase;
 }
@@ -2154,7 +2156,7 @@ html[data-theme="hive"] .hive-vault-generator-entropy {
     border: 1px solid rgba(116, 173, 146, 0.35);
     background: rgba(51, 95, 72, 0.14);
     color: var(--hive-success);
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     white-space: nowrap;
 }
@@ -2174,7 +2176,7 @@ html[data-theme="hive"] .hive-vault-generator-output code {
     min-width: 0;
     color: var(--hive-text-bright);
     font-family: var(--hive-font, "SFMono-Regular", Consolas, "Liberation Mono", monospace);
-    font-size: 10px;
+    font-size: 12px;
     line-height: 1.55;
     overflow-wrap: anywhere;
     white-space: pre-wrap;
@@ -2205,7 +2207,7 @@ html[data-theme="hive"] .hive-vault-generator-tab {
     color: var(--hive-muted);
     cursor: pointer;
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
 }
@@ -2229,7 +2231,7 @@ html[data-theme="hive"] .hive-vault-generator-length {
     align-items: center;
     gap: 9px;
     color: var(--hive-text-secondary);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -2241,7 +2243,7 @@ html[data-theme="hive"] .hive-vault-generator-length input[type="range"] {
 
 html[data-theme="hive"] .hive-vault-generator-length output {
     color: var(--hive-text-bright);
-    font-size: 10px;
+    font-size: 12px;
     text-align: right;
 }
 
@@ -2260,7 +2262,7 @@ html[data-theme="hive"] .hive-vault-generator-pill {
     color: var(--hive-muted);
     cursor: pointer;
     font: inherit;
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
@@ -2281,7 +2283,7 @@ html[data-theme="hive"] .hive-vault-generator-select {
     min-width: 0;
     gap: 5px;
     color: var(--hive-text-secondary);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
@@ -2296,7 +2298,7 @@ html[data-theme="hive"] .hive-vault-generator-select select {
     background: #07090b;
     color: var(--hive-text-secondary);
     font: inherit;
-    font-size: 8px;
+    font-size: 12px;
 }
 
 html[data-theme="hive"] .hive-vault-generator-passphrase .hive-vault-generator-pills {
@@ -2306,7 +2308,7 @@ html[data-theme="hive"] .hive-vault-generator-passphrase .hive-vault-generator-p
 html[data-theme="hive"] .hive-vault-generator-error {
     margin: 0;
     color: var(--hive-danger-text);
-    font-size: 8px;
+    font-size: 12px;
     line-height: 1.5;
 }
 
@@ -2348,7 +2350,7 @@ html[data-theme="hive"] .hive-vault-keygen-dialog-heading {
 html[data-theme="hive"] .hive-vault-keygen-dialog-heading h2 {
     margin: 6px 0 0;
     color: var(--hive-text-bright);
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 500;
 }
 
@@ -2423,7 +2425,7 @@ html[data-theme="hive"] .hive-error-status {
     border: 1px solid rgba(193, 111, 125, 0.38);
     background: rgba(119, 50, 63, 0.12);
     color: var(--hive-danger-text, #d9929d);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.11em;
     text-transform: uppercase;
 }
@@ -2431,7 +2433,7 @@ html[data-theme="hive"] .hive-error-status {
 html[data-theme="hive"] .hive-error-code {
     margin: 28px 0 0;
     color: rgba(199, 160, 166, 0.86);
-    font-size: clamp(68px, 16vw, 132px);
+    font-size: clamp(12px, 19.2vw, 38px);
     font-weight: 500;
     letter-spacing: -0.1em;
     line-height: 0.9;
@@ -2441,7 +2443,7 @@ html[data-theme="hive"] .hive-error-code {
 html[data-theme="hive"] .hive-error-panel h1 {
     margin: 22px 0 9px;
     color: var(--hive-text-bright);
-    font-size: clamp(23px, 4vw, 34px);
+    font-size: clamp(27.6px, 4.8vw, 38px);
     font-weight: 500;
     letter-spacing: -0.04em;
     line-height: 1.2;
@@ -2451,7 +2453,7 @@ html[data-theme="hive"] .hive-error-message {
     max-width: 58ch;
     margin: 0;
     color: var(--hive-muted);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.75;
 }
 
@@ -2465,7 +2467,7 @@ html[data-theme="hive"] .hive-error-actions {
 
 html[data-theme="hive"] .hive-error-link {
     color: var(--hive-rose-light);
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-decoration: none;
     text-transform: uppercase;
@@ -2484,7 +2486,7 @@ html[data-theme="hive"] .hive-error-readout {
     padding-top: 13px;
     border-top: 1px solid var(--hive-border-soft);
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.09em;
     text-transform: uppercase;
 }
@@ -2499,7 +2501,7 @@ html[data-theme="hive"] .hive-error-footer {
     justify-content: space-between;
     gap: 14px;
     color: var(--hive-muted);
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
 }
